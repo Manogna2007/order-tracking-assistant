@@ -1,0 +1,73 @@
+
+[
+  {
+    "ticket_id": "T101",
+    "subject": "Charged twice for my order",
+    "body": "I was charged twice for the same order. Please check whether I can get a refund.",
+    "customer_email": "alice@example.com",
+    "order_id": "A123"
+  },
+  {
+    "ticket_id": "T102",
+    "subject": "Where is my package?",
+    "body": "My order has not arrived yet. The delivery date has already passed.",
+    "customer_email": "bob@example.com",
+    "order_id": "A125"
+  },
+  {
+    "ticket_id": "T103",
+    "subject": "App crashes during checkout",
+    "body": "The mobile app crashes whenever I try to complete my payment.",
+    "customer_email": "charlie@example.com",
+    "order_id": "A124"
+  },
+  {
+    "ticket_id": "T104",
+    "subject": "Request for refund",
+    "body": "I received my order but the product was damaged. I would like to request a refund.",
+    "customer_email": "diana@example.com",
+    "order_id": "A126"
+  },
+  {
+    "ticket_id": "T105",
+    "subject": "Unable to log in",
+    "body": "I cannot log in to my account even after resetting my password.",
+    "customer_email": "emma@example.com",
+    "order_id": ""
+  },
+  {
+    "ticket_id": "T106",
+    "subject": "Payment deducted but order not placed",
+    "body": "Money was deducted from my bank account, but the website says my order was not placed.",
+    "customer_email": "frank@example.com",
+    "order_id": "A127"
+  },
+  {
+    "ticket_id": "T107",
+    "subject": "Delivery address change",
+    "body": "I want to change the delivery address for my order before it is shipped.",
+    "customer_email": "grace@example.com",
+    "order_id": "A128"
+  },
+  {
+    "ticket_id": "T108",
+    "subject": "Wrong item received",
+    "body": "I received a different product from the one I ordered. Please help me resolve this.",
+    "customer_email": "henry@example.com",
+    "order_id": "A124"
+  },
+  {
+    "ticket_id": "T109",
+    "subject": "Refund not received",
+    "body": "My refund was approved last week, but I still have not received the money.",
+    "customer_email": "isabella@example.com",
+    "order_id": "A125"
+  },
+  {
+    "ticket_id": "T110",
+    "subject": "Product information",
+    "body": "Can you tell me more about the warranty and return policy for your products?",
+    "customer_email": "jack@example.com",
+    "order_id": ""
+  }
+]
