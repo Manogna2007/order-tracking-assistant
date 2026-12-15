@@ -1,42 +1,99 @@
-# Order Tracking Assistant using Gemini Function Calling
+# AI-Powered Order Tracking & Customer Support Assistant
 
-A Python-based order tracking assistant built using Google's Gemini API. This project demonstrates how an LLM can use function calling to retrieve order information through a Python function.
+An AI-powered customer support project built using Python and Google's Gemini API. This project demonstrates **AI Function Calling**, allowing Gemini to interact with Python functions to retrieve information and handle customer support queries.
 
-## Features
-- Gemini API integration using the `google-genai` library.
-- Function declaration using a JSON schema.
-- Python function to look up order details.
-- Dynamic user input through the terminal.
-- Handles both existing and unknown order IDs.
-- Generates natural-language responses using Gemini.
+## Project Overview
 
-## How It Works
-1. The user enters an order-related query.
-2. Gemini identifies whether the `lookup_order_status` function is required.
-3. Python executes the function using the requested order ID.
-4. The function result is sent back to Gemini.
-5. Gemini generates a natural-language response.
+This project is developed in two stages:
+
+### Week 1: Order Tracking Assistant
+
+A simple AI-powered order tracking assistant that:
+- Accepts customer queries about their orders.
+- Uses Gemini Function Calling to identify when order information is needed.
+- Calls a Python function to retrieve order status.
+- Returns shipping status, location, and estimated delivery date.
+
+### Week 2: Customer Support Triage Agent
+
+An extension of the Week 1 project that processes multiple customer support tickets using an AI agent.
+
+Features:
+- Reads customer support tickets from a JSON file.
+- Classifies tickets into billing, shipping, bug, or other categories.
+- Looks up order information when required.
+- Checks refund eligibility using predefined rules.
+- Uses multi-turn function calling to handle multiple tool interactions.
+- Generates polite and helpful responses to customer queries.
+- Implements a maximum tool-calling limit to prevent endless loops.
 
 ## Technologies Used
+
 - Python
 - Google Gemini API
-- Google GenAI SDK
-- python-dotenv
+- Google GenAI Python SDK
+- JSON
+- Function Calling
 
-## Setup and Usage
+## Project Structure
 
-1. Clone this repository.
-2. Install the dependencies:
+```text
+order-tracking-assistant/
+│
+├── main.py
+├── tickets.json
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── .env
+```
 
-   `pip install -r requirements.txt`
+## Setup and Installation
 
-3. Create a `.env` file in the project folder and add your API key:
+1. Clone the repository:
 
-   `GEMINI_API_KEY=your_api_key_here`
+```bash
+git clone https://github.com/Manogna2007/order-tracking-assistant.git
+```
 
-4. Run the application:
+2. Navigate to the project directory:
 
-   `python main.py`
+```bash
+cd order-tracking-assistant
+```
 
-## Note
-This project uses mock order data for demonstration purposes. Gemini API availability may affect the final response generation.
+3. Create and activate a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+4. Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+5. Create a `.env` file and add your Gemini API key:
+
+```text
+GEMINI_API_KEY=your_api_key_here
+```
+
+6. Run the project:
+
+```bash
+python main.py
+```
+
+## Learning Outcomes
+
+- Understanding AI Function Calling.
+- Connecting Python functions with Gemini.
+- Implementing multi-turn tool interactions.
+- Processing structured data using JSON.
+- Building an AI-powered customer support workflow.
+
+## Security
+
+The API key is stored in an environment file and excluded from version control using `.gitignore`.
